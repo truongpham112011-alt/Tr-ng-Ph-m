@@ -1,3 +1,10 @@
 streamlit
 google-genai
-pillow
+duckduckgo-search
+gTTS
+lxml
+Pillow
+python-pptx
+yt-dlp
+requests
+beautifulsoup4
